@@ -1,0 +1,8 @@
+{
+  "name": "adapter-pattern",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/client.js"
+  }
+}
